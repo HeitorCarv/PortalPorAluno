@@ -1,0 +1,10 @@
+{
+  "id": "ingles",
+  "nome": "Inglês",
+  "paginas": {
+    "index": {
+      "titulo": "Resumo Geral",
+      "conteudoHtml": "<p>Conteúdo em breve.</p>"
+    }
+  }
+}

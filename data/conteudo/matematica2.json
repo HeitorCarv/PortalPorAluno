@@ -1,0 +1,14 @@
+{
+  "id": "matematica2",
+  "nome": "Matemática 2",
+  "paginas": {
+    "index": {
+      "titulo": "Resumo Geral",
+      "conteudoHtml": "<p>Conteúdo de Matemática 2 em breve.</p>"
+    },
+    "geometria": {
+      "titulo": "Geometria",
+      "conteudoHtml": "<p>Conteúdo em breve.</p>"
+    }
+  }
+}

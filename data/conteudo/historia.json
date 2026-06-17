@@ -1,0 +1,18 @@
+{
+  "id": "historia",
+  "nome": "História",
+  "paginas": {
+    "index": {
+      "titulo": "Resumo Geral",
+      "conteudoHtml": "<p>Conteúdo de História em breve.</p>"
+    },
+    "estudos-prova": {
+      "titulo": "Estudos prova hi",
+      "conteudoHtml": "<p>Resumo para a prova de História. Conteúdo em breve.</p>"
+    },
+    "resumo-materia": {
+      "titulo": "Resumo matéria",
+      "conteudoHtml": "<p>Resumo da matéria de História. Conteúdo em breve.</p>"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "biologia",
+    "nome": "Biologia",
+    "cor": "#4CAF50",
+    "subpaginas": []
+  },
+  {
+    "id": "fisica",
+    "nome": "Física",
+    "cor": "#2196F3",
+    "subpaginas": []
+  },
+  {
+    "id": "geografia",
+    "nome": "Geografia",
+    "cor": "#FF9800",
+    "subpaginas": [
+      { "titulo": "Tab 24", "arquivo": "tab24" }
+    ]
+  },
+  {
+    "id": "historia",
+    "nome": "História",
+    "cor": "#9C27B0",
+    "subpaginas": [
+      { "titulo": "Estudos prova hi", "arquivo": "estudos-prova" },
+      { "titulo": "Resumo matéria", "arquivo": "resumo-materia" }
+    ]
+  },
+  {
+    "id": "ingles",
+    "nome": "Inglês",
+    "cor": "#F44336",
+    "subpaginas": []
+  },
+  {
+    "id": "matematica1",
+    "nome": "Matemática 1",
+    "cor": "#3F51B5",
+    "subpaginas": [
+      { "titulo": "Resumo Prova 1", "arquivo": "resumo-p1" }
+    ]
+  },
+  {
+    "id": "matematica2",
+    "nome": "Matemática 2",
+    "cor": "#009688",
+    "subpaginas": [
+        { "titulo": "Geometria", "arquivo": "geometria" }
+    ]
+  },
+  {
+    "id": "portugues",
+    "nome": "Português",
+    "cor": "#795548",
+    "subpaginas": []
+  }
+]

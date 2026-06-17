@@ -1,0 +1,31 @@
+ O que foi entregue:
+
+   1. Arquitetura Data-Driven: Todo o conteúdo é carregado via fetch() a partir da pasta /data. Nenhum texto de matéria
+      ou horário está fixo no HTML.
+   2. Design Notion-Style: Interface limpa com fundo claro, sidebar branca com borda sutil, cards com sombras leves e
+      tipografia moderna.
+   3. Sidebar Dinâmica: Montada automaticamente a partir de materias.json. Inclui suporte a subpáginas expansíveis e
+      indicação visual da página ativa.
+   4. Página Inicial Completa: Renderiza dinamicamente a tabela de horários, banner de avisos e links de WhatsApp.
+   5. Template de Matéria Único: A página materia.html detecta a matéria e a subpágina via URL
+      (?id=geografia&pagina=tab24) e carrega o JSON correspondente.
+   6. Mobile-First: Menu hambúrguer funcional para celulares e layout responsivo.
+
+  ---
+
+  Guia Rápido de Edição
+
+  Se você quiser alterar o portal, basta editar os arquivos JSON na pasta /data:
+
+   * Trocar o Horário: Edite data/horario.json. Você pode adicionar novas linhas em horarios ou colunas em dias, e o
+     site vai ajustar a tabela sozinho.
+   * Adicionar uma Matéria:
+       1. Crie o arquivo de conteúdo em data/conteudo/sua-materia.json.
+       2. Adicione a entrada correspondente em data/materias.json.
+   * Alterar Aviso ou Título: Edite data/config.json.
+   * Editar Conteúdo de uma Aula: Vá na pasta data/conteudo/, escolha o arquivo da matéria e altere o campo
+     conteudoHtml (você pode usar tags HTML como <b>, <ul>, etc).
+
+  Como visualizar localmente
+  Como o site usa fetch, você precisa de um servidor local para evitar erros de segurança do navegador. Se tiver o
+  Python instalado, basta rodar:

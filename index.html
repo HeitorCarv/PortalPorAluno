@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal por Aluno</title>
+    <script>
+        (function() {
+            const tema = localStorage.getItem('ppa-theme');
+            if (tema === 'dark' || (!tema && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="menu-toggle">☰</button>
+    
+    <aside id="sidebar">
+        <div class="sidebar-header">
+            <span>Portal por Aluno</span>
+            <button id="theme-toggle" title="Mudar tema">🌙</button>
+        </div>
+        <nav class="sidebar-menu">
+            <!-- Dynamic menu here -->
+        </nav>
+    </aside>
+
+    <main>
+        <div class="container" id="app">
+            <h1 id="page-title">Carregando...</h1>
+            <div id="banner-container"></div>
+            
+            <section class="card">
+                <h2>Horário da aula</h2>
+                <div class="table-responsive">
+                    <table id="horario-table">
+                        <thead>
+                            <tr id="table-header">
+                                <!-- Dynamic header -->
+                            </tr>
+                        </thead>
+                        <tbody id="table-body">
+                            <!-- Dynamic rows -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="card">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <h2 style="margin-bottom: 0;">Atualizados hoje</h2>
+                    <span id="data-atualizacao" class="text-muted"></span>
+                </div>
+                <p>Confira os últimos resumos e materiais adicionados.</p>
+            </section>
+
+            <section class="card">
+                <h2>Notificações (WhatsApp)</h2>
+                <div id="whatsapp-links">
+                    <!-- Dynamic links -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/data-loader.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "id": "geografia",
+  "nome": "Geografia",
+  "paginas": {
+    "index": {
+      "titulo": "Resumo Geral",
+      "conteudoHtml": "<p>Conteúdo de Geografia em breve.</p>"
+    },
+    "tab24": {
+      "titulo": "Tab 24",
+      "conteudoHtml": "<p>Estudos sobre a Tab 24. Conteúdo em breve.</p>"
+    }
+  }
+}

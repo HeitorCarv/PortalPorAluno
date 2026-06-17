@@ -1,0 +1,12 @@
+{
+  "horarios": ["7:10", "8:00", "9:10", "10:00", "11:10", "12:00"],
+  "dias": ["Segunda", "Terça", "Quarta", "Quinta", "Sexta"],
+  "aulas": {
+    "7:10": ["História", "Artes", "Inglês", "Física", "Português"],
+    "8:00": ["Matemática 1", "Inglês", "Matemática 1", "Ed. Física", "Ed. Física"],
+    "9:10": ["Geografia", "Português", "Matemática 2", "Matemática 2", "Biologia"],
+    "10:00": ["Ed. Finan.", "Prod. Text.", "Matemática 1", "Geografia", "Português"],
+    "11:10": ["Química", "Inglês", "Matemática 2", "Inglês", "História"],
+    "12:00": ["Geografia", "Português", "Prod. Text.", "LIV", "Inglês"]
+  }
+}

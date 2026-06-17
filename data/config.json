@@ -1,0 +1,9 @@
+{
+  "titulo": "Portal por aluno",
+  "aviso": "Bem-vindo ao seu painel de estudos! Proximas provas: História (18/06); Português (22/06).",
+  "whatsapp": [
+    { "nome": "", "link": "https://chat.whatsapp.com/exemplo1" },
+    { "nome": "", "link": "https://chat.whatsapp.com/exemplo2" }
+  ],
+  "dataAtualizacao": "17/06/2026"
+}

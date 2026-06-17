@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matéria - Portal por Aluno</title>
+    <script>
+        (function() {
+            const tema = localStorage.getItem('ppa-theme');
+            if (tema === 'dark' || (!tema && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="menu-toggle">☰</button>
+    
+    <aside id="sidebar">
+        <div class="sidebar-header">
+            <span>Portal por Aluno</span>
+            <button id="theme-toggle" title="Mudar tema">🌙</button>
+        </div>
+        <nav class="sidebar-menu">
+            <!-- Dynamic menu here -->
+        </nav>
+    </aside>
+
+    <main>
+        <div class="container" id="app">
+            <nav style="margin-bottom: 10px;">
+                <a href="index.html" class="text-muted" style="text-decoration: none;">← Voltar ao início</a>
+            </nav>
+            <h1 id="subject-name">Carregando...</h1>
+            
+            <section class="card">
+                <h2 id="page-title">...</h2>
+                <div id="content-container">
+                    <p>Carregando conteúdo...</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/data-loader.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/theme.js"></script>
+    <script>
+        const SubjectApp = {
+            async init() {
+                await Sidebar.init();
+                
+                const urlParams = new URLSearchParams(window.location.search);
+                const id = urlParams.get('id');
+                const page = urlParams.get('pagina') || 'index';
+
+                if (!id) {
+                    window.location.href = 'index.html';
+                    return;
+                }
+
+                const data = await DataLoader.getConteudo(id);
+                if (data) {
+                    this.render(data, page);
+                } else {
+                    document.getElementById('subject-name').textContent = 'Matéria não encontrada';
+                    document.getElementById('content-container').innerHTML = '<p>Erro ao carregar o conteúdo desta matéria.</p>';
+                }
+            },
+
+            render(data, pageKey) {
+                document.getElementById('subject-name').textContent = data.nome;
+                document.title = `${data.nome} - Portal por Aluno`;
+
+                const page = data.paginas[pageKey] || data.paginas['index'];
+                
+                if (page) {
+                    document.getElementById('page-title').textContent = page.titulo;
+                    document.getElementById('content-container').innerHTML = page.conteudoHtml;
+                } else {
+                    document.getElementById('page-title').textContent = 'Página não encontrada';
+                    document.getElementById('content-container').innerHTML = '<p>O conteúdo solicitado não existe.</p>';
+                }
+            }
+        };
+
+        window.addEventListener('DOMContentLoaded', () => SubjectApp.init());
+    </script>
+</body>
+</html>
